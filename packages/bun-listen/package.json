@@ -24,7 +24,7 @@
 		}
 	},
 	"scripts": {
-		"build": "tsup src/index.ts --format esm --dts --clean --out-dir dist",
+		"build": "tsup src/index.ts --format esm --clean --out-dir dist && tsc -p tsconfig.build.json && node ../../scripts/rewrite-dts-extensions.mjs dist",
 		"test": "bun test src/*.test.ts",
 		"check": "tsc --noEmit -p tsconfig.json"
 	},

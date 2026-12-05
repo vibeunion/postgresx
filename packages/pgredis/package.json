@@ -84,7 +84,7 @@
     }
   },
   "scripts": {
-    "build": "tsup src/index.ts src/adapters/bun.ts src/adapters/node.ts src/adapters/web.ts src/adapters/ioredis.ts src/adapters/redis.ts src/kv-cache.ts src/kv.ts src/hash-index.ts src/set-index.ts src/sorted-set-index.ts src/list-index.ts src/pubsub-index.ts --format esm --dts --clean --out-dir dist --external pg --external pg-boss --external @postgresx/bun-listen",
+    "build": "tsup src/index.ts src/adapters/bun.ts src/adapters/node.ts src/adapters/web.ts src/adapters/ioredis.ts src/adapters/redis.ts src/kv-cache.ts src/kv.ts src/hash-index.ts src/set-index.ts src/sorted-set-index.ts src/list-index.ts src/pubsub-index.ts --format esm --clean --out-dir dist --external pg --external pg-boss --external @postgresx/bun-listen && tsc -p tsconfig.build.json && node ../../scripts/rewrite-dts-extensions.mjs dist",
     "test": "bun test src",
     "check": "tsc --noEmit -p tsconfig.json"
   },
