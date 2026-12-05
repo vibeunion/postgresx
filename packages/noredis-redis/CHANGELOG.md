@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.0](https://github.com/vibeunion/postgresx/compare/@postgresx/noredis-redis-v0.2.4...@postgresx/noredis-redis-v0.3.0) (2026-12-05)
+
+
+### Features
+
+* **list:** complete the list command surface ([#31](https://github.com/vibeunion/postgresx/issues/31)) ([a992bfd](https://github.com/vibeunion/postgresx/commit/a992bfd6bffc0671c4624a1b57cbe13a2b901135))
+* **sorted-set:** add zremrangebyscore, zremrangebyrank, zmscore and zrevrank ([#32](https://github.com/vibeunion/postgresx/issues/32)) ([bd1e54c](https://github.com/vibeunion/postgresx/commit/bd1e54c4048f2085f3e4af62d3afd7847796e273))
+
 ## [0.2.4](https://github.com/vibeunion/postgresx/compare/@postgresx/noredis-redis-v0.2.3...@postgresx/noredis-redis-v0.2.4) (2026-08-16)
 
 
