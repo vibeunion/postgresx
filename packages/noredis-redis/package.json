@@ -24,7 +24,7 @@
     }
   },
   "scripts": {
-    "build": "tsup src/index.ts --format esm --dts --clean --out-dir dist --external @postgresx/noredis",
+    "build": "tsup src/index.ts --format esm --clean --out-dir dist --external @postgresx/noredis && tsc -p tsconfig.build.json && node ../../scripts/rewrite-dts-extensions.mjs dist",
     "check": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
