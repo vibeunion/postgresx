@@ -1,6 +1,6 @@
 {
-  "packages/pgredis": "0.11.0",
-  "packages/noredis-ioredis": "0.2.4",
-  "packages/noredis-redis": "0.2.4",
-  "packages/bun-listen": "0.3.2"
+  "packages/pgredis": "0.12.0",
+  "packages/noredis-ioredis": "0.3.0",
+  "packages/noredis-redis": "0.3.0",
+  "packages/bun-listen": "0.4.0"
 }
